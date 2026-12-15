@@ -1,0 +1,12 @@
+{
+  "name": "Alex Example",
+  "role": "Independent designer",
+  "bio": "I design accessible digital experiences.",
+  "projects": [
+    {
+      "title": "Community website",
+      "description": "A responsive static website.",
+      "url": "https://example.com"
+    }
+  ]
+}
