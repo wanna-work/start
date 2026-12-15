@@ -38,3 +38,14 @@ WannaWork is a separate open-source initiative by Ilya Tataurov, drawing on his 
 - Founder-authored reading: [Portfolios beyond design](https://portfollo.ru/blog/portfolio-ne-dizaineru/) and [Turning referrals into orders through a portfolio link](https://portfollo.ru/blog/klienty-po-ssylke/).
 
 These references establish the maintainer's domain experience; they do not establish users, downloads or external contributions for WannaWork.
+
+## Showcase — earlier portfolio work
+
+These public repositories illustrate the design and content patterns that informed WannaWork. They predate the open-source toolkit and are not evidence of its adoption.
+
+| Example | What it illustrates |
+| --- | --- |
+| [Business-process consultant portfolio](https://github.com/wanna-work/vasilyeva_v) | Case-study structure, professional positioning and responsive presentation. |
+| [SMM portfolio demonstration](https://github.com/wanna-work/alinasmm) | Editorial presentation for beauty and lifestyle marketing; explicitly uses demonstration data, not verified customer results. |
+
+Only links to existing public repositories are included; no private client files are republished.
