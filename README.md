@@ -28,3 +28,13 @@ Initial implementation with browser editor. No adoption or external contributor 
 ## Contributing
 
 See CONTRIBUTING.md. The new toolkit code is MIT-licensed; this does not grant rights to unrelated existing site assets or third-party material.
+
+## Project background and press
+
+WannaWork is a separate open-source initiative by Ilya Tataurov, drawing on his experience building portfolio websites through Portfollo, a commercial service. The following references concern that earlier work, not adoption of this toolkit.
+
+- Independent coverage: [Unisender — interactive Yandex-inspired portfolio](https://www.unisender.com/ru/blog/news/paren-sdelal-idealnoe-rezyume-dlya-yandeksa-no-rabotat-tam-dazhe-ne-sobiralsya/). The article identifies Tataurov as Portfollo's founder and reports over 130,000 Threads views for the related portfolio campaign at publication.
+- [Portfollo](https://portfollo.ru/) — commercial portfolio service.
+- Founder-authored reading: [Portfolios beyond design](https://portfollo.ru/blog/portfolio-ne-dizaineru/) and [Turning referrals into orders through a portfolio link](https://portfollo.ru/blog/klienty-po-ssylke/).
+
+These references establish the maintainer's domain experience; they do not establish users, downloads or external contributions for WannaWork.
