@@ -2,6 +2,10 @@
 
 An early-stage, dependency-free static portfolio generator for independent professionals and developers. It converts a JSON profile into a responsive standalone HTML document, without a proprietary hosting service or runtime framework.
 
+## Browser studio
+
+[Open the studio on GitHub Pages](https://wanna-work.github.io/start/toolkit/). Edit a profile, add projects, choose one of three themes, preview the result and download HTML or JSON. Profile data is processed locally in your browser.
+
 ## Quick start
 
 Requires Node.js 22 or newer.
@@ -19,7 +23,7 @@ The existing FAST.START landing page at the repository root is separate from the
 
 ## Status
 
-Initial implementation. No adoption or external contributor claims are made. Planned improvements include alternative layouts, localization, and browser-based accessibility testing.
+Initial implementation with browser editor. No adoption or external contributor claims are made. Planned improvements include additional layouts, localization, and browser-based accessibility testing.
 
 ## Contributing
 
